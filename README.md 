@@ -1,0 +1,133 @@
+# 📰 AI News Fact Checker
+
+A machine learning-powered web application that analyzes news articles and provides fake/real predictions along with live news verification using current news sources.
+
+## 🚀 Features
+
+* Fake News Detection using Machine Learning
+* TF-IDF Text Vectorization
+* Logistic Regression Classifier
+* Confidence Score Prediction
+* Interactive Gauge Visualization
+* Probability Breakdown Charts
+* Live News Source Retrieval using NewsAPI
+* Multi-Page Streamlit Dashboard
+* Analytics Dashboard
+* Responsive Web Interface
+
+---
+
+## 📊 Model Performance
+
+| Metric        | Value           |
+| ------------- | --------------- |
+| Accuracy      | 97.52%          |
+| Dataset Size  | 44,898 Articles |
+| Fake Articles | 23,481          |
+| Real Articles | 21,417          |
+
+---
+
+## 🏗️ Project Architecture
+
+News Article
+
+↓
+
+Text Cleaning
+
+↓
+
+TF-IDF Vectorization
+
+↓
+
+Logistic Regression Model
+
+↓
+
+Prediction
+
+↓
+
+Confidence Analysis
+
+↓
+
+Live News Verification
+
+---
+
+## 📷 Screenshots
+
+### Home Page
+
+![Home](screenshots/home.png)
+
+### Prediction Result
+
+![Result](screenshots/result.png)
+
+### Analytics Dashboard
+
+![Analytics](screenshots/analytics.png)
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Streamlit
+* Scikit-Learn
+* Pandas
+* Plotly
+* NewsAPI
+* Pickle
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/AI-News-Fact-Checker.git
+cd AI-News-Fact-Checker
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create a `.env` file:
+
+```env
+NEWS_API_KEY=YOUR_API_KEY
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 📈 Future Improvements
+
+* Advanced Claim Verification
+* AI-Generated Evidence Summaries
+* Source Credibility Scoring
+* Transformer-Based Models (BERT)
+* Multi-Language Support
+* Docker Deployment
+
+---
+
+## 👩‍💻 Author
+
+Hafsa Mubeen
+
+Built as a machine learning and NLP portfolio project demonstrating fake news detection, visualization, API integration, and dashboard development.
